@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+</head>
+<body style="font-family: Arial; margin:0; background-color:#f4f4f4;">
+
+    <!-- Header -->
+    <header style="background:#333; color:white; padding:20px; text-align:center;">
+        <h1>Your Name</h1>
+        <p>Web Developer | Student | Creator</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav style="background:#555; padding:10px; text-align:center;">
+        <a href="#about" style="color:white; margin:10px;">About</a>
+        <a href="#projects" style="color:white; margin:10px;">Projects</a>
+        <a href="#contact" style="color:white; margin:10px;">Contact</a>
+    </nav>
+
+    <!-- About Section -->
+    <section id="about" style="padding:20px;">
+        <h2>About Me</h2>
+        <p>Hello! I'm a passionate developer who loves building websites and learning new technologies.</p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" style="padding:20px; background:#fff;">
+        <h2>My Projects</h2>
+
+        <div style="margin-bottom:15px;">
+            <h3>Project 1</h3>
+            <p>Description of your project.</p>
+        </div>
+
+        <div style="margin-bottom:15px;">
+            <h3>Project 2</h3>
+            <p>Description of your project.</p>
+        </div>
+
+        <div style="margin-bottom:15px;">
+            <h3>Project 3</h3>
+            <p>Description of your project.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" style="padding:20px;">
+        <h2>Contact Me</h2>
+        <p>Email: your@email.com</p>
+        <p>Phone: 1234567890</p>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background:#333; color:white; text-align:center; padding:10px;">
+        <p>© 2026 Your Name. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
